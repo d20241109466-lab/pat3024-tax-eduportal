@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAT3024 | TaxWise EduPortal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #17243b;
+}
+header {
+    background: #10233f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+header p {
+    color: #d4deed;
+}
+nav {
+    background: #1c3557;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+nav a {
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+}
+nav a:hover {
+    background: #b58b38;
+}
+.hero {
+    background: linear-gradient(135deg, #10233f, #285b82);
+    color: white;
+    padding: 65px 25px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+.hero p {
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 20px auto;
+}
+.tag {
+    color: #f5cf78;
+    letter-spacing: 2px;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.modules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #0000000d;
+    border-top: 5px solid #b58b38;
+}
+.card h3 {
+    line-height: 1.5;
+}
+.card p {
+    color: #526174;
+    line-height: 1.7;
+}
+button, .btn {
+    display: inline-block;
+    background: #173b60;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+}
+button:hover, .btn:hover {
+    background: #b58b38;
+}
+.pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+}
+.pillar {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #dce3ec;
+}
+.pillar h1 {
+    color: #b58b38;
+    font-size: 40px;
+}
+.pillar p {
+    color: #526174;
+    line-height: 1.6;
+}
+.module-content {
+    background: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #b58b38;
+}
+footer {
+    background: #10233f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>UNIVERSITI PENDIDIKAN SULTAN IDRIS</h2>
+    <p>Faculty of Management and Economics</p>
+    <p>PAT3024: Corporate Taxation (Taxation 2)</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#module1">Corporate Case</a>
+    <a href="#module2">Tax Calculator</a>
+    <a href="#module3">Risk Scanner</a>
+    <a href="#module4">Legal Explorer</a>
+    <a href="#aadab">AaDab</a>
+</nav>
+
+<section class="hero" id="home">
+    <div class="tag">A261 | SEMESTER 1</div>
+    <h1>TaxWise EduPortal</h1>
+    <h2>Corporate Tax Optimization with 'AaDab'</h2>
+    <p>
+        An interactive educational platform designed to
+        explore legitimate corporate tax planning,
+        Malaysian taxation legislation, professional
+        integrity and ethical decision-making.
+    </p>
+    <a href="#modules" class="btn">Explore Learning Modules</a>
+</section>
+
+<section class="container" id="modules">
+    <h2 class="section-title">Interactive Learning Modules</h2>
+
+    <div class="modules">
+
+        <div class="card">
+            <h3>📁 Module 1</h3>
+            <h3>Corporate Case Hub</h3>
+            <p>Explore the corporate profile, financial
+            statements and primary audit documents.</p>
+            <a href="#module1" class="btn">Open Module</a>
+        </div>
+
+        <div class="card">
+            <h3>🧮 Module 2</h3>
+            <h3>Dynamic Form C Optimization Calculator</h3>
+            <p>Calculate chargeable income and compare
+            unoptimized and AaDab-optimized tax liabilities.</p>
+            <a href="#module2" class="btn">Open Module</a>
+        </div>
+
+        <div class="card">
+            <h3>⚖️ Module 3</h3>
+            <h3>AaDab Integrity & Section 140 Risk Scanner</h3>
+            <p>Evaluate tax planning strategies, ethical
+            conduct and potential anti-avoidance risks.</p>
+            <a href="#module3" class="btn">Open Module</a>
+        </div>
+
+        <div class="card">
+            <h3>📚 Module 4</h3>
+            <h3>Statutory Legal Explorer</h3>
+            <p>Explore the Income Tax Act 1967,
+            Public Rulings, Q&A and reflective learning.</p>
+            <a href="#module4" class="btn">Open Module</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="aadab">
+
+    <h2 class="section-title">The Five Pillars of 'AaDab'</h2>
+
+    <div class="pillars">
+
+        <div class="pillar">
+            <h1>A</h1>
+            <h3>Amanah</h3>
+            <strong>Trust & Transparency</strong>
+            <p>Maintain honest financial reporting
+            and verifiable tax documentation.</p>
+        </div>
+
+        <div class="pillar">
+            <h1>a</h1>
+            <h3>Adil</h3>
+            <strong>Social Equity & Fair Share</strong>
+            <p>Promote fairness and responsible
+            tax contributions to society.</p>
+        </div>
+
+        <div class="pillar">
+            <h1>D</h1>
+            <h3>Disiplin</h3>
+            <strong>Compliance & Governance</strong>
+            <p>Comply with tax legislation,
+            statutory deadlines and procedures.</p>
+        </div>
+
+        <div class="pillar">
+            <h1>a</h1>
+            <h3>Akhlak</h3>
+            <strong>Professional Integrity</strong>
+            <p>Reject artificial transactions
+            and unethical tax practices.</p>
+        </div>
+
+        <div class="pillar">
+            <h1>b</h1>
+            <h3>Barakah</h3>
+            <strong>Blessing & Public Welfare</strong>
+            <p>Support sustainable business practices
+            and community wellbeing.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+
+    <div class="module-content" id="module1">
+        <h2>Module 1: Corporate Case Hub</h2>
+        <p>Company profile and primary audit documents.</p>
+        <p>Content under development.</p>
+    </div>
+
+    <div class="module-content" id="module2">
+        <h2>Module 2: Dynamic Form C Calculator</h2>
+        <p>Interactive corporate tax computation
+        and optimization comparison.</p>
+        <p>Calculator under development.</p>
+    </div>
+
+    <div class="module-content" id="module3">
+        <h2>Module 3: AaDab & Section 140 Risk Scanner</h2>
+        <p>Ethical assessment and tax avoidance risk analysis.</p>
+        <p>Risk scanner under development.</p>
+    </div>
+
+    <div class="module-content" id="module4">
+        <h2>Module 4: Legal Explorer & Reflective Learning</h2>
+        <p>Malaysian tax legislation, Public Rulings,
+        Q&A and student reflections.</p>
+        <p>Content under development.</p>
+    </div>
+
+</section>
+
+<footer>
+    <strong>PAT3024 Corporate Taxation</strong>
+    <p>Bachelor of Accounting | UPSI</p>
+    <p>Academic Session A261 | Semester 1</p>
+    <p>For educational purposes only.</p>
+</footer>
+
+</body>
+</html>
